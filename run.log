@@ -1,0 +1,21 @@
+2026-05-01T06:38:48 [INFO] ============================================================
+2026-05-01T06:38:48 [INFO] JOB START
+2026-05-01T06:38:48 [INFO] ============================================================
+2026-05-01T06:38:48 [INFO] Input:   data.csv
+2026-05-01T06:38:48 [INFO] Config:  config.yaml
+2026-05-01T06:38:48 [INFO] Output:  metrics.json
+2026-05-01T06:38:48 [INFO] Log:     run.log
+2026-05-01T06:38:48 [INFO] Loading config from: config.yaml
+2026-05-01T06:38:48 [INFO] Config validated — seed=42, window=5, version=v1
+2026-05-01T06:38:48 [INFO] Random seed set: numpy.random.seed(42)
+2026-05-01T06:38:48 [INFO] Loading dataset from: data.csv
+2026-05-01T06:38:48 [INFO] Dataset loaded: 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-01T06:38:48 [INFO] Computing rolling mean with window=5
+2026-05-01T06:38:48 [INFO] Rolling mean computed — 9996 valid values (4 warm-up rows excluded as NaN)
+2026-05-01T06:38:48 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-05-01T06:38:48 [INFO] Signal generated — 1s: 4989, 0s: 5007 (from 9996 valid rows)
+2026-05-01T06:38:48 [INFO] Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=35ms
+2026-05-01T06:38:48 [INFO] Metrics written to: metrics.json
+2026-05-01T06:38:48 [INFO] ============================================================
+2026-05-01T06:38:48 [INFO] JOB END — status=success
+2026-05-01T06:38:48 [INFO] ============================================================
